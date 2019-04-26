@@ -37,3 +37,12 @@ similar to `cat` but adds syntax highlighting.
 
 ## Adding color to your command prompt
 See [arch-wiki](https://wiki.archlinux.org/index.php/Bash/Prompt_customization).
+
+## Adding color to pacman
+> pacman - the main package manager for Arch Linux
+
+To add colored output to pacman you just need to uncomment:
+```
+Color
+```
+In the `/etc/pacman.conf`.
