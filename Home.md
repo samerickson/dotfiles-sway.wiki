@@ -16,4 +16,4 @@ either just a link to the page, or a brief explanation with a link to the
 wiki page for users that require additional assistance, or knowledge 
 regarding the subject.
 
-Further reading [Project goals.](Project-Goals.md)
+Further reading [Project goals.](Project-Goals)
