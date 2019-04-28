@@ -13,6 +13,7 @@ the images on `wayland`. If that doesnt fix your issues, check the `~/.config/ra
 set preview_images true
 set preview_images_method kitty
 ```
+If the configuration files are not present, enter `ranger --copy-config=all`.
 
 Finally: you man need to install `python-pillow` manually using:
 ```
