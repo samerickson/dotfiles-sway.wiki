@@ -13,7 +13,7 @@ Now the next time you boot your console font will automatically be changed to `t
 
 Icons are not displaying in waybar
 ----------------------------------
-For this you need to have `otf-font-awesome` installed. 
+For this you need to have `otf-font-awesome` installed. If that does not work try: `ttf-symbola` or `ttf-emojione` note that these are both `aur` packages.
 
 
 Everything in my browser is monospace
