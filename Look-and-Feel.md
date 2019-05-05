@@ -3,6 +3,9 @@ For the most part I try not to worry about what my setup looks too much,
 otherwise I end up spending days tweaking terminal colors. That being said,
 you probably still want things to look a litter better than the defaults.
 
+## Wallpaper
+I have set the main _sway_ config to look for an image at `~/.config` named `wallpaper.*` where the extension does not matter, but the file name and location does. Change that file, and reload sway using `$mod+Shift+c`. 
+
 I use 
 [papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
 for my icons, and [matcha](https://github.com/vinceliuice/matcha) as my 
