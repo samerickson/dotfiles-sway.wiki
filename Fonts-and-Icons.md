@@ -27,28 +27,4 @@ Start by grabbing a complete font collection such as:
 3. Ubuntu fonts: `ttf-ubuntu-font-family`
 4. Microsoft fonts: `ttf-ms-win10`
 
-Then make changes to you `~/.config/fonts/font.conf` file. If that files does not exist, create it using your favorite text editor.
-
-Note that in order to use the following you need to install `ttf-liberation`.
-```
-<?xml version='1.0'?>
-<!DOCTYPE fontconfig SYSTEM 'fonts.dtd'>
-<fontconfig>
-	<alias>
-		<family>serif</family>
-		<prefer><family>Liberation Serif</family></prefer>	
-	</alias>
-	<alias>
-    	<family>sans-serif</family>
-    	<prefer><family>Liberation Sans</family></prefer>
-	</alias>
-	<alias>
-    	<family>sans</family>
-    	<prefer><family>Liberation Sans</family></prefer>
-  	</alias>
-  	<alias>
-    	<family>monospace</family>
-    	<prefer><family>Liberation Mono</family></prefer>
-</alias>
-</fontconfig>
-```
+Now check your browsers settings, and change the default fonts.
